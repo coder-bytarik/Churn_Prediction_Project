@@ -1,0 +1,15 @@
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Virtual environment directory
+venv/
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Model and Scaler files
+*.pkl
+
+# Data file (Ignore if too large or sensitive)
+Churn_Modelling.csv
